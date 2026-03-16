@@ -1,7 +1,7 @@
 from Bio import SeqIO
 import os
 
-input_fasta = "/data/internship_data/nidhi/aba/new_output/extraction/genes/blaNDM-1.fasta"  # rename to .fasta if needed
+input_fasta = "/data/internship_data/nidhi/aba/new_output/extraction/genes/blaNDM-1.fasta"  
 output_dir = "/data/internship_data/nidhi/aba/new_output/extraction/split_samples/blaNDM-1"
 
 os.makedirs(output_dir, exist_ok=True)
